@@ -79,7 +79,6 @@ jobs:
         run: |
           python -m pip install --upgrade pip==25.2 pip-tools
           pip-sync requirements.txt requirements-dev.txt
-          ansible-galaxy collection install community.docker
           ansible --version
           molecule --version
       # The runner's chrony AppArmor profile attaches by path, so it also confines
